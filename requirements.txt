@@ -1,0 +1,9 @@
+sentence-transformers
+scikit-learn~=1.7.2
+numpy~=2.3.3
+pandas~=2.3.3
+PyYAML
+tqdm
+joblib~=1.5.2
+
+spacy~=3.8.7
